@@ -1,7 +1,8 @@
 {
-    "lastchanged": 1796558859.355832,
-    "mtime": "Sun Dec  6 13:07:39 2026",
-    "size": 1265702344,
-    "url": "https://smodels.web.cern.ch/smodels/database/official330-vlq.pcl",
-    "sha1": "3e12f95ec9138f54a43c98b4b7c8a0c5bd5e0bd8"
+    "lastchanged": 1796904414.5534194,
+    "mtime": "Thu Dec 10 13:06:54 2026",
+    "size": 1164910060,
+    "n_analyses": 185,
+    "url": "https://smodels.web.cern.ch/smodels/database/official330.pcl",
+    "sha1": "b719c25efac3c39563a178ac8209a08e4450c8e8"
 }
