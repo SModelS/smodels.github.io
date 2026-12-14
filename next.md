@@ -15,6 +15,52 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Timoth&eacute;e Pascal
 [![Docs](https://img.shields.io/badge/docs-main-blue.svg)](https://smodels.readthedocs.io)
 
 ------------------------------------------------------------------------
+
+### 17 Dec 2026: [SModelS version 3.3.0](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
+
+Changes in the code:
+  * Fixed a bug with prefit CLs and upper limit values for NNs
+  * Fixed the Asimov data treatment for simplified likelihoods and analysis
+    combinations, aligning their CLs and upper limits with the NN treatment.
+    Asimov computers are now cached per evaluation type, nll\_minA is the
+    Asimov nll at mu=0, and the a posteriori convention uses mu\_hat=0 and
+    nll=nllA. Results for simplified-likelihood and analysis-combination
+    CLs and upper limits may change slightly.
+  * Fixed database.getExpResults ( txnames = [ ... ] ) filter, it got ignored
+    in recent SModelS versions.
+  * Renamed the pmSigma argument to nnSigma in the statistical interfaces.
+    nnSigma explicitly denotes the uncertainty from the NN model only, not
+    any other statistical or systematic uncertainty.
+  * Small build fix for resummino adapter if gsl is in non-standard path
+  * mu=1e9 added to list of values tried out when bracketing UL
+  * Phasing out getLlhds in favor of getNLLs
+  * A "~" in database paths now expands to $HOME
+  * NNAdapter now imported from hep\_olll (pypi)
+
+Changes/additions to the database:
+  * Introduced model type "full\_pyhf" in statModels
+  * NN models in existing analyses:
+    - Updated NN models for ATLAS-SUSY-2019-09, ATLAS-SUSY-2019-08,
+                            ATLAS-SUSY-2018-04, ATLAS-SUSY-2018-32
+    - Changed to NN model with signal uncertainties for ATLAS-SUSY-2018-16
+  * Database update: new UL and EM results for VLQ topologies
+    (new txnames TBB*, TTT*, TXX*, TYY*) from recast in arXiv:2609.00127
+    for ATLAS-SUSY-2016-07, ATLAS-SUSY-2016-14, ATLAS-SUSY-2018-09,
+    ATLAS-SUSY-2018-10, ATLAS-SUSY-2018-22, ATLAS-SUSY-2018-31,
+    CMS-SUS-16-033, CMS-SUS-19-006, CMS-EXO-19-002 and CMS-TOP-18-003
+    (CMS-EXO-19-002 and CMS-TOP-18-003 are new analyses in v3.3.0)
+
+Changes that do not affect the end user:
+  * First experimental support for roofit via spey
+  * Updated unit-test reference outputs for the revised Asimov treatment.
+  * Introduced convenience theoryprediction.experimentalId method
+  * In case a text database is given, and we have an unpickling error,
+    try repickling (only affecting running in parallel on clusters
+    with text database)
+  * Started modelMeta to document provenance of stats models
+  * Increased verbosity in determineBrentBracket
+  * Small fix in pyhfInterface.totalYieldsFromSignals debugging method
+
 ### 1 Oct 2026: [SModelS version 3.2.1](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
 
 * Fix in official database pickle causing crashes
