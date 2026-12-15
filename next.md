@@ -16,9 +16,9 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Timoth&eacute;e Pascal
 
 ------------------------------------------------------------------------
 
-### 17 Dec 2026: [SModelS version 3.3.0](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
+### 15 Dec 2026: [SModelS version 3.3.0](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
 
-Changes in the code:
+**Changes in the code:**
   * Fixed a bug with prefit CLs and upper limit values for NNs
   * Fixed the Asimov data treatment for simplified likelihoods and analysis
     combinations, aligning their CLs and upper limits with the NN treatment.
@@ -37,7 +37,7 @@ Changes in the code:
   * A "~" in database paths now expands to $HOME
   * NNAdapter now imported from hep\_olll (pypi)
 
-Changes/additions to the database:
+**Changes/additions to the database:**
   * Introduced model type "full\_pyhf" in statModels
   * NN models in existing analyses:
     - Updated NN models for ATLAS-SUSY-2019-09, ATLAS-SUSY-2019-08,
@@ -50,7 +50,7 @@ Changes/additions to the database:
     CMS-SUS-16-033, CMS-SUS-19-006, CMS-EXO-19-002 and CMS-TOP-18-003
     (CMS-EXO-19-002 and CMS-TOP-18-003 are new analyses in v3.3.0)
 
-Changes that do not affect the end user:
+**Changes that do not affect the end user:**
   * First experimental support for roofit via spey
   * Updated unit-test reference outputs for the revised Asimov treatment.
   * Introduced convenience theoryprediction.experimentalId method
@@ -60,23 +60,6 @@ Changes that do not affect the end user:
   * Started modelMeta to document provenance of stats models
   * Increased verbosity in determineBrentBracket
   * Small fix in pyhfInterface.totalYieldsFromSignals debugging method
-
-### 1 Oct 2026: [SModelS version 3.2.1](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
-
-* Fix in official database pickle causing crashes
-* Renamed 'out-of-repo printer' to 'custom printer'
-* Custom printers can now also be used with runSModelS
-* Recipe for custom printer added, custom printers also mentioned in OutputDescription
-* Added mechanism to check that printers do not overwrite each other
-* Fix for printerRegistry in combination with ncpus > 1 multiprocessing and custom printers
-* Renamed types to smodels\_types to avoid name clashes
-* Silenced an "unknown solver option 'disp'" warning in scipy
-* Onnx\_session\_options defined in runtime
-* Disabled telemetry for onnxruntime as it causes problems on some mac os systems
-* Loosened a consistency check on ML models
-* Improved github's live shells for mac OS
-* Bumped up pythia8 from 8317 to 8318
-* Updated authorlist in BANNER
 
 ### 2 Sep 2026: [SModelS version 3.2.0](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
 
