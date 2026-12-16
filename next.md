@@ -16,7 +16,7 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Timoth&eacute;e Pascal
 
 ------------------------------------------------------------------------
 
-### 15 Dec 2026: [SModelS version 3.3.0](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
+### 16 Dec 2026: [SModelS version 3.3.0](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
 
 **Changes in the code:**
   * Fixed a bug with prefit CLs and upper limit values for NNs
