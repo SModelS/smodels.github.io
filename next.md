@@ -44,12 +44,12 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Timoth&eacute;e Pascal
                             ATLAS-SUSY-2018-04, ATLAS-SUSY-2018-32
     - Changed to NN model with signal uncertainties for ATLAS-SUSY-2018-16
   * Database update: new UL and EM results for VLQ topologies
-    (new txnames TBB*, TTT*, TXX*, TYY*) from recast in arXiv:2609.00127
+    (new txnames TBB\*, TTT\*, TXX\*, TYY\*) from recast in arXiv:2609.00127
     for ATLAS-SUSY-2016-07, ATLAS-SUSY-2016-14, ATLAS-SUSY-2018-09,
     ATLAS-SUSY-2018-10, ATLAS-SUSY-2018-22, ATLAS-SUSY-2018-31,
     CMS-SUS-16-033, CMS-SUS-19-006, CMS-EXO-19-002 and CMS-TOP-18-003
     (CMS-EXO-19-002 and CMS-TOP-18-003 are new analyses in v3.3.0)
-    **WARNING:** the vector-like quark maps (TTT*,TXX*,...)
+    **WARNING:** the vector-like quark maps (TTT\*,TXX\*,...)
     in CMS-SUS-19-006-agg are quite off, consider loading the "nonaggregated"
     database in addition to the "official" database if your physics
     scenario entails VLQs
