@@ -5,14 +5,17 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
 
  <font color='grey'>Previously involved in SModelS: Ga&#235;l Alguero, Mohammad Mahdi Altakach, Federico Ambrogi, Jan Heisig, Charanjit K. Khosa, Juhi Dutta, Suchita Kulkarni, Ursula Laa, Veronika Magerl, Wolfgang Magerl, Sahana Narasimha, Philipp Neuhuber, Timoth&eacute;e Pascal, Doris Proschofsky, Camila Ramos, Humberto Reyes-Gonz&aacute;lez, Th&eacute;o Reymermier, Jory Sonneveld, Michael Traub, Yoxara Villamizar, Matthias Wolf, Alicia Wongel </font>
 
-<nav class="smodels-nav" aria-label="SModelS resources">
-  <a href="https://smodels.readthedocs.io/en/latest/">Online manual</a>
-  <a href="https://smodels.readthedocs.io/en/latest/Installation.html">Installation</a>
-  <a href="https://smodels.github.io/docs/ListOfAnalyses">List of analyses</a>
-  <a href="https://smodels.github.io/docs/Validation">Validation</a>
-  <a href="https://smodels.github.io/docs/SmsDictionary">SMS dictionary</a>
-  <a href="https://github.com/SModelS/smodels/issues">Q&amp;A</a>
-  <a href="https://github.com/SModelS/smodels/blob/main/KnownIssues">Known issues</a>
+<nav align="center">
+  <a href="https://smodels.readthedocs.io/en/latest/"><img src="pics/navigation/online-manual.svg" alt="Online manual" width="145" height="34"></a>
+  <a href="https://smodels.readthedocs.io/en/latest/Installation.html"><img src="pics/navigation/installation.svg" alt="Installation" width="145" height="34"></a>
+  <a href="https://smodels.github.io/docs/ListOfAnalyses"><img src="pics/navigation/list-of-analyses.svg" alt="List of analyses" width="145" height="34"></a>
+  <a href="https://smodels.github.io/docs/Validation"><img src="pics/navigation/validation-plots.svg" alt="Validation plots" width="145" height="34"></a>
+  <a href="https://smodels.github.io/docs/SmsDictionary"><img src="pics/navigation/sms-dictionary.svg" alt="SMS dictionary" width="145" height="34"></a>
+  <a href="https://github.com/SModelS/smodels/issues"><img src="pics/navigation/q-and-a.svg" alt="Q &amp; A" width="145" height="34"></a>
+ <a href="https://github.com/SModelS/smodels/blob/main/KnownIssues"><img src="pics/navigation/known-issues.svg" alt="Known issues" width="145" height="34"></a>
+   <a href="https://github.com/SModelS/smodels"><img src="pics/navigation/source-code.svg" alt="Source code" width="145" height="34"></a>
+  <a href="https://github.com/SModelS/smodels-database-release"><img src="pics/navigation/databases.svg" alt="Databases" width="145" height="34"></a>
+  <a href="https://smodels.github.io/docs/CodeReleases"><img src="pics/navigation/releases.svg" alt="Releases" width="145" height="34"></a>
 </nav>
 
 ------------------------------------------------------------------------
@@ -75,14 +78,9 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
 
 ## Further information
 
-* See the [release notes](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html) and [database releases](https://github.com/SModelS/smodels-database-release/releases).
+* SModelS is interfaced to [micrOMEGAs](https://micromegasdm.github.io) (see section 15.2 of the [micrOMEGAs manual](https://micromegasdm.github.io/v7.1/manual_7.1.pdf)) and to [NMSSMTools](https://www.lupm.in2p3.fr/users/nmssm/package.html). Note that the micrOMEGAs interface comes with its own cross section computation via Calchep.
 * A discussion of re-interpretation methods and tools, and recommendations about the presentation of results can be found in this [report](https://arxiv.org/abs/2003.07868) by the [LHC Reinterpretation Forum](https://twiki.cern.ch/twiki/bin/view/LHCPhysics/InterpretingLHCresults), [arXiv:2003.07868](https://arxiv.org/abs/2003.07868).
 * A list of [publications referring to SModelS](https://inspirehep.net/literature?sort=mostrecent&size=25&page=1&q=refersto%3Arecid%3A1269436) from Inspire.
-* SModelS is interfaced to [micrOMEGAs](https://micromegasdm.github.io) (see section 15.2 of the [micrOMEGAs manual](https://micromegasdm.github.io/v7.1/manual_7.1.pdf)) and to [NMSSMTools](https://www.lupm.in2p3.fr/users/nmssm/package.html). Note that the micrOMEGAs interface comes with its own cross section computation via Calchep.
-
-### Issues
-
-* For questions and comments, see the github issue tracker at <https://github.com/SModelS/smodels/issues>.
 
 ------------------------------------------------------------------------
 
@@ -104,35 +102,12 @@ Moreover
 For convenience a [references.bib](https://github.com/SModelS/smodels/blob/main/references.bib) file containing all relevant references is provided with the [code](https://github.com/SModelS/smodels/).
 Likewise, a [database.bib](https://github.com/SModelS/smodels-database-release/blob/main/database.bib) file with references to all the ATLAS and CMS analyses used is provided in the [text database](https://github.com/SModelS/smodels-database-release/).
 
-------------------------------------------------------------------------
-
-## Working principle
-
-SModelS is an automatic, public tool for interpreting simplified-model results
-from the LHC. It is based on a general procedure to decompose Beyond the
-Standard Model (BSM) collider signatures into Simplified Model Spectrum (SMS)
-topologies. Our method provides a way to cast BSM predictions for the LHC in
-a model independent framework, which can be directly confronted with the
-relevant experimental constraints. The main SModelS ingredients are
-
-  * the decomposition of the BSM spectrum into SMS topologies
-  * a database of experimental SMS results
-  * matching between the decomposition and results database, including the tools to perform various kinds of statistical inference
-
-as illustrated in the scheme below.
-
-<p align="center"><img src="https://smodels.github.io/pics/smodelsSchemeV3.png" width="640" height="500"></p>
-
-
-### Release history
-* For code and database releases, see [download](docs/CodeReleases)
-
 
 <br><br>
 
-<img src="logos/CCNH-logo.jpg" height="140pt" align="bottom"> &nbsp; &nbsp;
-<img src="logos/mbi.png" height="160pt" align="bottom"> &nbsp; &nbsp;
-<img src="logos/LPSC_Grenoble_Modane.jpg" height="140pt" align="bottom"> <br>
+<img src="logos/CCNH-logo.jpg" height="120pt" align="bottom"> &nbsp; &nbsp;
+<img src="logos/LPSC_Grenoble_Modane.jpg" height="120pt" align="bottom"> <br>
+<img src="logos/mbi.png" height="140pt" align="bottom"> &nbsp; &nbsp;
 <!-- <img src="logos/rwth.png" height="80pt" align="middle"> &nbsp; -->
 <!-- <img src="logos/hephy-logo.png" height="140pt" align="bottom"> &nbsp; &nbsp; -->
 <!-- <img src="logos/unige.png" height="120pt" align="middle"> &nbsp; -->
