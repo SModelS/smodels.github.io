@@ -5,7 +5,7 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
 
  <font color='grey'>Previously involved in SModelS: Ga&#235;l Alguero, Mohammad Mahdi Altakach, Federico Ambrogi, Jan Heisig, Charanjit K. Khosa, Juhi Dutta, Suchita Kulkarni, Ursula Laa, Veronika Magerl, Wolfgang Magerl, Sahana Narasimha, Philipp Neuhuber, Timoth&eacute;e Pascal, Doris Proschofsky, Camila Ramos, Humberto Reyes-Gonz&aacute;lez, Th&eacute;o Reymermier, Jory Sonneveld, Michael Traub, Yoxara Villamizar, Matthias Wolf, Alicia Wongel </font>
 
-<nav align="center">
+<nav align="left">
   <a href="https://smodels.readthedocs.io/en/latest/"><img src="pics/navigation/online-manual.svg" alt="Online manual" width="145" height="34"></a>
   <a href="https://smodels.readthedocs.io/en/latest/Installation.html"><img src="pics/navigation/installation.svg" alt="Installation" width="145" height="34"></a>
   <a href="https://smodels.github.io/docs/ListOfAnalyses"><img src="pics/navigation/list-of-analyses.svg" alt="List of analyses" width="145" height="34"></a>
@@ -18,10 +18,13 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
   <a href="https://smodels.github.io/docs/CodeReleases"><img src="pics/navigation/releases.svg" alt="Releases" width="145" height="34"></a>
 </nav>
 
+<br>
+
 [![GitHub Project](https://img.shields.io/badge/GitHub--blue?style=social&logo=GitHub)](https://github.com/SModelS)
 [![PyPI version](https://badge.fury.io/py/smodels.svg)](https://badge.fury.io/py/smodels)
 [![Anaconda version](https://anaconda.org/conda-forge/smodels/badges/version.svg)](https://anaconda.org/conda-forge/smodels/) 
 [![CodeFactor](https://www.codefactor.io/repository/github/smodels/smodels/badge/main)](https://www.codefactor.io/repository/github/smodels/smodels/overview/main)
+[![Docs](https://img.shields.io/badge/docs-main-blue.svg)](https://smodels.readthedocs.io)
 [![OpenMAPP](pics/openmapp-badge.svg)](https://openmapp.gitlab.io/analysis-summary/)
 
 ------------------------------------------------------------------------
@@ -52,14 +55,14 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
     - Updated NN models for ATLAS-SUSY-2019-09, ATLAS-SUSY-2019-08,
                             ATLAS-SUSY-2018-04, ATLAS-SUSY-2018-32
     - Changed to NN model with signal uncertainties for ATLAS-SUSY-2018-16
-  * Database update: new UL and EM results for VLQ topologies
+  * Database update: new UL and EM results for vector-like quark (VLQ) topologies
     (new txnames TBB\*, TTT\*, TXX\*, TYY\*) from recast in arXiv:2609.00127
     for ATLAS-SUSY-2016-07, ATLAS-SUSY-2016-14, ATLAS-SUSY-2018-09,
     ATLAS-SUSY-2018-10, ATLAS-SUSY-2018-22, ATLAS-SUSY-2018-31,
     CMS-SUS-16-033, CMS-SUS-19-006, CMS-EXO-19-002 and CMS-TOP-18-003
-    (CMS-EXO-19-002 and CMS-TOP-18-003 are new analyses in v3.3.0)
-    - **WARNING:** for scenarios with vector-like quarks (TTT\*,TXX\*,...)
-    consider using the "nonaggregated" database in addition to "official"
+    (CMS-EXO-19-002 and CMS-TOP-18-003 are new analyses in v3.3.0).
+    **NOTE:** for scenarios with vector-like quarks we recommend using 
+    the "nonaggregated" database add-on in addition to "official".
 
 **Changes that do not affect the end user:**
   * First experimental support for roofit via spey
