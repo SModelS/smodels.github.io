@@ -49,7 +49,7 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Timoth&eacute;e Pascal
     ATLAS-SUSY-2018-10, ATLAS-SUSY-2018-22, ATLAS-SUSY-2018-31,
     CMS-SUS-16-033, CMS-SUS-19-006, CMS-EXO-19-002 and CMS-TOP-18-003
     (CMS-EXO-19-002 and CMS-TOP-18-003 are new analyses in v3.3.0)
-    - **WARNING:** for scenarios with vector-like quarks (TTT*,TXX*,...)
+    - **WARNING:** for scenarios with vector-like quarks (TTT\*,TXX\*,...)
     consider using the "nonaggregated" database in addition to "official"
 
 **Changes that do not affect the end user:**
