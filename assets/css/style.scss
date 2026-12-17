@@ -1,0 +1,32 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.markdown-body .smodels-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 16px 0 24px;
+}
+.markdown-body .smodels-nav a {
+  display: inline-block;
+  padding: 9px 13px;
+  background: #245781;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.markdown-body .smodels-nav a:hover, .markdown-body .smodels-nav a:focus-visible {
+  background: #163b5b;
+  color: #fff;
+  text-decoration: none;
+}
+.markdown-body .smodels-nav a:focus-visible {
+  outline: 2px solid #245781;
+  outline-offset: 3px;
+}

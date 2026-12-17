@@ -1,9 +1,19 @@
 <p align="center"><img src="https://smodels.github.io/pics/banner.png" alt="banner"></p>
 
 # A tool for interpreting simplified-model results from the LHC
-Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Timoth&eacute;e Pascal, Wolfgang Waltenberger
+Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
 
- <font color='grey'>Previously involved in SModelS: Ga&#235;l Alguero, Mohammad Mahdi Altakach, Federico Ambrogi, Jan Heisig, Charanjit K. Khosa, Juhi Dutta, Suchita Kulkarni, Ursula Laa, Veronika Magerl, Wolfgang Magerl, Sahana Narasimha, Philipp Neuhuber, Doris Proschofsky, Camila Ramos, Humberto Reyes-Gonz&aacute;lez, Th&eacute;o Reymermier, Jory Sonneveld, Michael Traub, Yoxara Villamizar, Matthias Wolf, Alicia Wongel </font>
+ <font color='grey'>Previously involved in SModelS: Ga&#235;l Alguero, Mohammad Mahdi Altakach, Federico Ambrogi, Jan Heisig, Charanjit K. Khosa, Juhi Dutta, Suchita Kulkarni, Ursula Laa, Veronika Magerl, Wolfgang Magerl, Sahana Narasimha, Philipp Neuhuber, Timoth&eacute;e Pascal, Doris Proschofsky, Camila Ramos, Humberto Reyes-Gonz&aacute;lez, Th&eacute;o Reymermier, Jory Sonneveld, Michael Traub, Yoxara Villamizar, Matthias Wolf, Alicia Wongel </font>
+
+<nav class="smodels-nav" aria-label="SModelS resources">
+  <a href="https://smodels.readthedocs.io/en/latest/">Online manual</a>
+  <a href="https://smodels.readthedocs.io/en/latest/Installation.html">Installation</a>
+  <a href="https://smodels.github.io/docs/ListOfAnalyses">List of analyses</a>
+  <a href="https://smodels.github.io/docs/Validation">Validation</a>
+  <a href="https://smodels.github.io/docs/SmsDictionary">SMS dictionary</a>
+  <a href="https://github.com/SModelS/smodels/issues">Q&amp;A</a>
+  <a href="https://github.com/SModelS/smodels/blob/main/KnownIssues">Known issues</a>
+</nav>
 
 ------------------------------------------------------------------------
 
@@ -12,10 +22,8 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Timoth&eacute;e Pascal
 [![Anaconda version](https://anaconda.org/conda-forge/smodels/badges/version.svg)](https://anaconda.org/conda-forge/smodels/)
 <!-- [![Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SModelS/tutorials/blob/main/index.ipynb) -->
 [![CodeFactor](https://www.codefactor.io/repository/github/smodels/smodels/badge/main)](https://www.codefactor.io/repository/github/smodels/smodels/overview/main)
-[![Docs](https://img.shields.io/badge/docs-main-blue.svg)](https://smodels.readthedocs.io)
 
 ------------------------------------------------------------------------
-
 ### 17 Dec 2026: [SModelS version 3.3.0](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
 
 **Changes in the code:**
@@ -63,28 +71,11 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Timoth&eacute;e Pascal
   * Increased verbosity in determineBrentBracket
   * Small fix in pyhfInterface.totalYieldsFromSignals debugging method
 
-### 2 Sep 2026: [SModelS version 3.2.0](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
-
-* **First support for NN surrogate statistical models (ONNX format)**
-* Modified the syntax for statistical models in the database: in the globalInfo.txt files, the fields datasetOrder, covariance, jsonFiles and jsonFiles\_FullLikelihood have been replaced by regionMappings, regionSets and statModels. Note that this **breaks backwards compatibility**
-* Small fixes in likelihood calculations and pyhf interface
-* Moved all interfaces from .likelihoods to .nlls
-* Updated lheReader to properly deal with MG5 LHE files (fixes github issue [#53](https://github.com/SModelS/smodels/issues/53), see also discussion [#54](https://github.com/SModelS/smodels/issues/54))
-* Fixed pythia8 paths in automatic downloader
-* Introduced a printer registry for out-of-repo printers
-* Database extension (stat models): added ONNX models to ATLAS-SUSY-2018-04, ATLAS-SUSY-2018-16, ATLAS-SUSY-2018-32, ATLAS-SUSY-2019-08, ATLAS-SUSY-2019-09 -- thanks to Humberto Reyes-Gonzalez, Joaquin Iturriza Ramirez and Rafal Maselek
-* Database extension (new results): added ATLAS-SUSY-2018-09 (EM), ATLAS-SUSY-2019-04 (EM), ATLAS-SUSY-2020-27 (UL+EM), CMS-SUS-18-004 (EM), CMS-EXO-19-019 (UL), CMS-SUS-21-008 (UL), CMS-SUS-23-003 (UL) -- thanks to Lucas Heck and Axel Schwingrouber-Mazet for valuable contributions
-* Database now pickles with protocol 5 instead of protocol 4
-
 ------------------------------------------------------------------------
 
-## Documentation and further info
+## Further information
 
-* A detailed documentation is available in the [online manual](https://smodels.readthedocs.io/en/latest/)
-* For instructions on how to install SModelS, check the [installation section in the manual](https://smodels.readthedocs.io/en/latest/Installation.html).
-* Here are the [list of analyses](docs/ListOfAnalyses) in the latest database version, the respective [validation plots](docs/Validation) and an [SMS dictionary](https://smodels.github.io/docs/SmsDictionary) explaining the Tx names used by SModelS.
-* You may also want to check the [release notes](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html), the [database releases](https://github.com/SModelS/smodels-database-release/releases)
-and [known issues](https://github.com/SModelS/smodels/blob/main/KnownIssues)
+* See the [release notes](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html) and [database releases](https://github.com/SModelS/smodels-database-release/releases).
 * A discussion of re-interpretation methods and tools, and recommendations about the presentation of results can be found in this [report](https://arxiv.org/abs/2003.07868) by the [LHC Reinterpretation Forum](https://twiki.cern.ch/twiki/bin/view/LHCPhysics/InterpretingLHCresults), [arXiv:2003.07868](https://arxiv.org/abs/2003.07868).
 * A list of [publications referring to SModelS](https://inspirehep.net/literature?sort=mostrecent&size=25&page=1&q=refersto%3Arecid%3A1269436) from Inspire.
 * SModelS is interfaced to [micrOMEGAs](https://micromegasdm.github.io) (see section 15.2 of the [micrOMEGAs manual](https://micromegasdm.github.io/v7.1/manual_7.1.pdf)) and to [NMSSMTools](https://www.lupm.in2p3.fr/users/nmssm/package.html). Note that the micrOMEGAs interface comes with its own cross section computation via Calchep.
