@@ -111,9 +111,9 @@ Likewise, a [database.bib](https://github.com/SModelS/smodels-database-release/b
 
 <br><br>
 
-<img src="logos/CCNH-logo.jpg" height="120pt" align="bottom"> &nbsp; &nbsp;
-<img src="logos/LPSC_Grenoble_Modane.jpg" height="100pt" align="bottom">
-<img src="logos/mbi.png" height="140pt" align="bottom"> &nbsp; &nbsp;
+<img src="logos/CCNH-logo.jpg" height="180pt" align="bottom"> &nbsp; &nbsp;
+<img src="logos/LPSC_Grenoble_Modane.jpg" height="150pt" align="bottom">
+<img src="logos/mbi.png" height="210pt" align="bottom"> &nbsp; &nbsp;
 <!-- <img src="logos/rwth.png" height="80pt" align="middle"> &nbsp; -->
 <!-- <img src="logos/hephy-logo.png" height="140pt" align="bottom"> &nbsp; &nbsp; -->
 <!-- <img src="logos/unige.png" height="120pt" align="middle"> &nbsp; -->
