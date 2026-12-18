@@ -3,6 +3,7 @@
     "mtime": "Fri Dec 18 10:47:09 2026",
     "size": 1279225239,
     "n_analyses": 190,
-    "url": "https://smodels.web.cern.ch/smodels/database/official330.pcl",
+    "doi": "10.5281/zenodo.25379074",
+    "url": "https://zenodo.org/records/25379074/files/official330.pcl",
     "sha1": "f170f404327e112bc4ba9843ddd2c06a1d77740e"
 }
