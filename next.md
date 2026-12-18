@@ -28,7 +28,7 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
 [![OpenMAPP](pics/openmapp-badge.svg)](https://openmapp.gitlab.io/analysis-summary/)
 
 ------------------------------------------------------------------------
-### 18 Dec 2026: [SModelS version 3.3.0](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
+### 17 Dec 2026: [SModelS version 3.3.0](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
 
 **Changes in the code:**
   * Fixed a bug with prefit CLs and upper limit values for NNs
@@ -111,7 +111,7 @@ Likewise, a [database.bib](https://github.com/SModelS/smodels-database-release/b
 
 <br><br>
 
-<img src="logos/CCNH-logo.jpg" height="165pt" align="bottom"> &nbsp; &nbsp;
+<img src="logos/logo_usp.png" height="145pt" align="bottom"> &nbsp; &nbsp;
 <img src="logos/LPSC_Grenoble_Modane.jpg" height="135pt" align="bottom"> &nbsp; &nbsp;
 <img src="logos/mbi.png" height="190pt" align="bottom">
 <!-- <img src="logos/rwth.png" height="80pt" align="middle"> &nbsp; -->
