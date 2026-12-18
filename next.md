@@ -1,11 +1,24 @@
 <p align="center"><img src="https://smodels.github.io/pics/banner.png" alt="banner"></p>
 
 # A tool for interpreting simplified-model results from the LHC
-Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Timoth&eacute;e Pascal, Wolfgang Waltenberger
+Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
 
- <font color='grey'>Previously involved in SModelS: Ga&#235;l Alguero, Mohammad Mahdi Altakach, Federico Ambrogi, Jan Heisig, Charanjit K. Khosa, Juhi Dutta, Suchita Kulkarni, Ursula Laa, Veronika Magerl, Wolfgang Magerl, Sahana Narasimha, Philipp Neuhuber, Doris Proschofsky, Camila Ramos, Humberto Reyes-Gonz&aacute;lez, Th&eacute;o Reymermier, Jory Sonneveld, Michael Traub, Yoxara Villamizar, Matthias Wolf, Alicia Wongel </font>
+ <font color='grey'>Previously involved in SModelS: Ga&#235;l Alguero, Mohammad Mahdi Altakach, Federico Ambrogi, Jan Heisig, Charanjit K. Khosa, Juhi Dutta, Suchita Kulkarni, Ursula Laa, Veronika Magerl, Wolfgang Magerl, Sahana Narasimha, Philipp Neuhuber, Timoth&eacute;e Pascal, Doris Proschofsky, Camila Ramos, Humberto Reyes-Gonz&aacute;lez, Th&eacute;o Reymermier, Jory Sonneveld, Michael Traub, Yoxara Villamizar, Matthias Wolf, Alicia Wongel </font>
 
-------------------------------------------------------------------------
+<nav align="left">
+  <a href="https://smodels.readthedocs.io/en/latest/"><img src="pics/navigation/online-manual.svg" alt="Online manual" width="145" height="34"></a>
+  <a href="https://smodels.readthedocs.io/en/latest/Installation.html"><img src="pics/navigation/installation.svg" alt="Installation" width="145" height="34"></a>
+  <a href="https://smodels.github.io/docs/ListOfAnalyses"><img src="pics/navigation/list-of-analyses.svg" alt="List of analyses" width="145" height="34"></a>
+  <a href="https://smodels.github.io/docs/Validation"><img src="pics/navigation/validation-plots.svg" alt="Validation plots" width="145" height="34"></a>
+  <a href="https://smodels.github.io/docs/SmsDictionary"><img src="pics/navigation/sms-dictionary.svg" alt="SMS dictionary" width="145" height="34"></a>
+  <a href="https://github.com/SModelS/smodels/issues"><img src="pics/navigation/q-and-a.svg" alt="Q &amp; A" width="145" height="34"></a>
+ <a href="https://github.com/SModelS/smodels/blob/main/KnownIssues"><img src="pics/navigation/known-issues.svg" alt="Known issues" width="145" height="34"></a>
+   <a href="https://github.com/SModelS/smodels"><img src="pics/navigation/source-code.svg" alt="Source code" width="145" height="34"></a>
+  <a href="https://github.com/SModelS/smodels-database-release"><img src="pics/navigation/databases.svg" alt="Databases" width="145" height="34"></a>
+  <a href="https://smodels.github.io/docs/CodeReleases"><img src="pics/navigation/releases.svg" alt="Releases" width="145" height="34"></a>
+</nav>
+
+<br><br>
 
 [![GitHub Project](https://img.shields.io/badge/GitHub--blue?style=social&logo=GitHub)](https://github.com/SModelS)
 [![PyPI version](https://badge.fury.io/py/smodels.svg)](https://badge.fury.io/py/smodels)
@@ -13,17 +26,20 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Timoth&eacute;e Pascal
 <!-- [![Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SModelS/tutorials/blob/main/index.ipynb) -->
 [![CodeFactor](https://www.codefactor.io/repository/github/smodels/smodels/badge/main)](https://www.codefactor.io/repository/github/smodels/smodels/overview/main)
 [![Docs](https://img.shields.io/badge/docs-main-blue.svg)](https://smodels.readthedocs.io)
+[![OpenMAPP](pics/openmapp-badge.svg)](https://openmapp.gitlab.io/analysis-summary/)
 
 ------------------------------------------------------------------------
 
-### 17 Dec 2026: [SModelS version 3.3.0](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
+### 18 Dec 2026: [SModelS version 3.3.0](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
 
 **Changes in the code:**
   * Fixed a bug with prefit CLs and upper limit values for NNs
   * Fixed the Asimov data treatment for simplified likelihoods and analysis
     combinations, aligning their CLs and upper limits with the NN treatment.
-    Results for simplified-likelihood and analysis-combination CLs and
-    upper limits may change slightly
+    Asimov computers are now cached per evaluation type, nll\_minA is the
+    Asimov nll at mu=0, and the a posteriori convention uses mu\_hat=0 and
+    nll=nllA. Results for simplified-likelihood and analysis-combination
+    CLs and upper limits may change slightly
   * Fixed database.getExpResults ( txnames = [ ... ] ) filter, it got ignored
     in recent SModelS versions
   * A "~" in database paths now expands to $HOME
@@ -39,7 +55,7 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Timoth&eacute;e Pascal
     - Updated NN models for ATLAS-SUSY-2019-09, ATLAS-SUSY-2019-08,
                             ATLAS-SUSY-2018-04, ATLAS-SUSY-2018-32
     - Changed to NN model with signal uncertainties for ATLAS-SUSY-2018-16
-  * Database update: new UL and EM results for vector-like quark (VLQ) topologies
+  * Database update: new UL-type and EM-type results for vector-like quark (VLQ) topologies
     (new txnames TBB\*, TTT\*, TXX\*, TYY\*) from recast in arXiv:2609.00127
     for ATLAS-SUSY-2016-07, ATLAS-SUSY-2016-14, ATLAS-SUSY-2018-09,
     ATLAS-SUSY-2018-10, ATLAS-SUSY-2018-22, ATLAS-SUSY-2018-31,
@@ -62,7 +78,7 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Timoth&eacute;e Pascal
     nnSigma explicitly denotes the uncertainty from the NN model only, not
     any other statistical or systematic uncertainty
   * Small build fix for resummino adapter if gsl is in non-standard path
-  * mu=1e9 added to list of values tried out when bracketing UL
+  * mu=1e9 added to list of values tried out when bracketing upper limits
   * Phasing out getLlhds in favor of getNLLs
   * Fixed potential double counting of topologies for overlapping txnames
     in EM results
