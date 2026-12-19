@@ -111,7 +111,7 @@ Likewise, a [database.bib](https://github.com/SModelS/smodels-database-release/b
 
 <br><br>
 
-<img src="logos/logo_usp.png" height="145pt" align="bottom"> &nbsp; &nbsp;
+<img src="logos/logo_usp.png" height="140pt" align="bottom"> &nbsp; &nbsp;
 <img src="logos/LPSC_Grenoble_Modane.jpg" height="135pt" align="bottom"> &nbsp; &nbsp;
 <img src="logos/mbi.png" height="190pt" align="bottom">
 <!-- <img src="logos/rwth.png" height="80pt" align="middle"> &nbsp; -->
