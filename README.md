@@ -5,7 +5,7 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
 
 <p> <font color='grey'>Previously involved in SModelS: Ga&#235;l Alguero, Mohammad Mahdi Altakach, Federico Ambrogi, Jan Heisig, Charanjit K. Khosa, Juhi Dutta, Suchita Kulkarni, Ursula Laa, Veronika Magerl, Wolfgang Magerl, Sahana Narasimha, Philipp Neuhuber, Timoth&eacute;e Pascal, Doris Proschofsky, Camila Ramos, Humberto Reyes-Gonz&aacute;lez, Th&eacute;o Reymermier, Jory Sonneveld, Michael Traub, Yoxara Villamizar, Matthias Wolf, Alicia Wongel </font></p>
 
-<nav align="left">
+<p><nav align="left">
   <a href="https://smodels.readthedocs.io/en/latest/"><img src="pics/navigation/online-manual.svg" alt="Online manual" width="145" height="34"></a>
   <a href="https://smodels.readthedocs.io/en/latest/Installation.html"><img src="pics/navigation/installation.svg" alt="Installation" width="145" height="34"></a>
   <a href="https://smodels.github.io/docs/ListOfAnalyses"><img src="pics/navigation/list-of-analyses.svg" alt="List of analyses" width="145" height="34"></a>
@@ -16,16 +16,16 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
    <a href="https://github.com/SModelS/smodels"><img src="pics/navigation/source-code.svg" alt="Source code" width="145" height="34"></a>
   <a href="https://github.com/SModelS/smodels-database-release"><img src="pics/navigation/databases.svg" alt="Databases" width="145" height="34"></a>
   <a href="https://smodels.github.io/docs/CodeReleases"><img src="pics/navigation/releases.svg" alt="Releases" width="145" height="34"></a>
-</nav>
+</nav></p>
 
-<br>
-
+<p>
 [![GitHub Project](https://img.shields.io/badge/GitHub--blue?style=social&logo=GitHub)](https://github.com/SModelS)
 [![PyPI version](https://badge.fury.io/py/smodels.svg)](https://badge.fury.io/py/smodels)
 [![Anaconda version](https://anaconda.org/conda-forge/smodels/badges/version.svg)](https://anaconda.org/conda-forge/smodels/) 
 [![CodeFactor](https://www.codefactor.io/repository/github/smodels/smodels/badge/main)](https://www.codefactor.io/repository/github/smodels/smodels/overview/main)
 [![Docs](https://img.shields.io/badge/docs-main-blue.svg)](https://smodels.readthedocs.io)
 [![OpenMAPP](pics/openmapp-badge.svg)](https://openmapp.gitlab.io/analysis-summary/)
+</p>
 
 ------------------------------------------------------------------------
 ### 17 Dec 2026: [SModelS version 3.3.0](https://github.com/SModelS/smodels/releases) available ([what's new](https://smodels.readthedocs.io/en/latest/ReleaseUpdate.html))
