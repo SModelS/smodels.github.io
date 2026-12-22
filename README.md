@@ -3,7 +3,7 @@
 # A tool for interpreting simplified-model results from the LHC
 Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
 
- <font color='grey'>Previously involved in SModelS: Ga&#235;l Alguero, Mohammad Mahdi Altakach, Federico Ambrogi, Jan Heisig, Charanjit K. Khosa, Juhi Dutta, Suchita Kulkarni, Ursula Laa, Veronika Magerl, Wolfgang Magerl, Sahana Narasimha, Philipp Neuhuber, Timoth&eacute;e Pascal, Doris Proschofsky, Camila Ramos, Humberto Reyes-Gonz&aacute;lez, Th&eacute;o Reymermier, Jory Sonneveld, Michael Traub, Yoxara Villamizar, Matthias Wolf, Alicia Wongel </font>
+<p> <font color='grey'>Previously involved in SModelS: Ga&#235;l Alguero, Mohammad Mahdi Altakach, Federico Ambrogi, Jan Heisig, Charanjit K. Khosa, Juhi Dutta, Suchita Kulkarni, Ursula Laa, Veronika Magerl, Wolfgang Magerl, Sahana Narasimha, Philipp Neuhuber, Timoth&eacute;e Pascal, Doris Proschofsky, Camila Ramos, Humberto Reyes-Gonz&aacute;lez, Th&eacute;o Reymermier, Jory Sonneveld, Michael Traub, Yoxara Villamizar, Matthias Wolf, Alicia Wongel </font></p>
 
 <nav align="left">
   <a href="https://smodels.readthedocs.io/en/latest/"><img src="pics/navigation/online-manual.svg" alt="Online manual" width="145" height="34"></a>
@@ -18,7 +18,7 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
   <a href="https://smodels.github.io/docs/CodeReleases"><img src="pics/navigation/releases.svg" alt="Releases" width="145" height="34"></a>
 </nav>
 
-<br><br>
+<br>
 
 [![GitHub Project](https://img.shields.io/badge/GitHub--blue?style=social&logo=GitHub)](https://github.com/SModelS)
 [![PyPI version](https://badge.fury.io/py/smodels.svg)](https://badge.fury.io/py/smodels)
@@ -37,17 +37,15 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
     Asimov computers are now cached per evaluation type, nll\_minA is the
     Asimov nll at mu=0, and the a posteriori convention uses mu\_hat=0 and
     nll=nllA. Results for simplified-likelihood and analysis-combination
-    CLs and upper limits may change slightly.
+    CLs and upper limits may change slightly
   * Fixed database.getExpResults ( txnames = [ ... ] ) filter, it got ignored
-    in recent SModelS versions.
-  * Renamed the pmSigma argument to nnSigma in the statistical interfaces.
-    nnSigma explicitly denotes the uncertainty from the NN model only, not
-    any other statistical or systematic uncertainty.
-  * Small build fix for resummino adapter if gsl is in non-standard path
-  * mu=1e9 added to list of values tried out when bracketing UL
-  * Phasing out getLlhds in favor of getNLLs
+    in recent SModelS versions
   * A "~" in database paths now expands to $HOME
   * NNAdapter now imported from hep\_olll (pypi)
+  * Theory predictions for combined SRs now list only the txnames, topologies
+    and signal cross-section entering the combination.
+    This can lead to small changes in the output, but it does not impact
+    the r-value
 
 **Changes/additions to the database:**
   * Introduced model type "full\_pyhf" in statModels
@@ -55,18 +53,18 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
     - Updated NN models for ATLAS-SUSY-2019-09, ATLAS-SUSY-2019-08,
                             ATLAS-SUSY-2018-04, ATLAS-SUSY-2018-32
     - Changed to NN model with signal uncertainties for ATLAS-SUSY-2018-16
-  * Database update: new UL and EM results for vector-like quark (VLQ) topologies
+  * Database update: new UL-type and EM-type results for vector-like quark (VLQ) topologies
     (new txnames TBB\*, TTT\*, TXX\*, TYY\*) from recast in arXiv:2609.00127
     for ATLAS-SUSY-2016-07, ATLAS-SUSY-2016-14, ATLAS-SUSY-2018-09,
     ATLAS-SUSY-2018-10, ATLAS-SUSY-2018-22, ATLAS-SUSY-2018-31,
     CMS-SUS-16-033, CMS-SUS-19-006, CMS-EXO-19-002 and CMS-TOP-18-003
-    (CMS-EXO-19-002 and CMS-TOP-18-003 are new analyses in v3.3.0).
-    **NOTE:** for scenarios with vector-like quarks we recommend using 
-    the "nonaggregated" database add-on in addition to "official".
+    (CMS-EXO-19-002 and CMS-TOP-18-003 are new analyses in v3.3.0)
+    - **NOTE:** for scenarios with VLQs, it is recommended to
+    use the "nonaggregated" database add-on in addition to "official"
 
 **Changes that do not affect the end user:**
   * First experimental support for roofit via spey
-  * Updated unit-test reference outputs for the revised Asimov treatment.
+  * Updated unit-test reference outputs for the revised Asimov treatment
   * Introduced convenience theoryprediction.experimentalId method
   * In case a text database is given, and we have an unpickling error,
     try repickling (only affecting running in parallel on clusters
@@ -74,6 +72,14 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
   * Started modelMeta to document provenance of stats models
   * Increased verbosity in determineBrentBracket
   * Small fix in pyhfInterface.totalYieldsFromSignals debugging method
+  * Renamed the pmSigma argument to nnSigma in the statistical interfaces.
+    nnSigma explicitly denotes the uncertainty from the NN model only, not
+    any other statistical or systematic uncertainty
+  * Small build fix for resummino adapter if gsl is in non-standard path
+  * mu=1e9 added to list of values tried out when bracketing upper limits
+  * Phasing out getLlhds in favor of getNLLs
+  * Fixed potential double counting of topologies for overlapping txnames
+    in EM results
 
 
 ## Further information
@@ -105,9 +111,9 @@ Likewise, a [database.bib](https://github.com/SModelS/smodels-database-release/b
 
 <br><br>
 
-<img src="logos/CCNH-logo.jpg" height="120pt" align="bottom"> &nbsp; &nbsp;
-<img src="logos/LPSC_Grenoble_Modane.jpg" height="100pt" align="bottom"> <br>
-<img src="logos/mbi.png" height="140pt" align="bottom"> &nbsp; &nbsp;
+<img src="logos/logo_usp.png" height="100pt" align="bottom"> &nbsp; &nbsp;
+<img src="logos/LPSC_Grenoble_Modane.jpg" height="120pt" align="bottom"> &nbsp; &nbsp;
+<img src="logos/mbi-2.png" height="120pt" align="bottom">
 <!-- <img src="logos/rwth.png" height="80pt" align="middle"> &nbsp; -->
 <!-- <img src="logos/hephy-logo.png" height="140pt" align="bottom"> &nbsp; &nbsp; -->
 <!-- <img src="logos/unige.png" height="120pt" align="middle"> &nbsp; -->
