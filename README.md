@@ -3,7 +3,7 @@
 # A tool for interpreting simplified-model results from the LHC
 Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
 
- <font color='grey'>Previously involved in SModelS: Ga&#235;l Alguero, Mohammad Mahdi Altakach, Federico Ambrogi, Jan Heisig, Charanjit K. Khosa, Juhi Dutta, Suchita Kulkarni, Ursula Laa, Veronika Magerl, Wolfgang Magerl, Sahana Narasimha, Philipp Neuhuber, Timoth&eacute;e Pascal, Doris Proschofsky, Camila Ramos, Humberto Reyes-Gonz&aacute;lez, Th&eacute;o Reymermier, Jory Sonneveld, Michael Traub, Yoxara Villamizar, Matthias Wolf, Alicia Wongel </font>
+<p> <font color='grey'>Previously involved in SModelS: Ga&#235;l Alguero, Mohammad Mahdi Altakach, Federico Ambrogi, Jan Heisig, Charanjit K. Khosa, Juhi Dutta, Suchita Kulkarni, Ursula Laa, Veronika Magerl, Wolfgang Magerl, Sahana Narasimha, Philipp Neuhuber, Timoth&eacute;e Pascal, Doris Proschofsky, Camila Ramos, Humberto Reyes-Gonz&aacute;lez, Th&eacute;o Reymermier, Jory Sonneveld, Michael Traub, Yoxara Villamizar, Matthias Wolf, Alicia Wongel </font></p>
 
 <nav align="left">
   <a href="https://smodels.readthedocs.io/en/latest/"><img src="pics/navigation/online-manual.svg" alt="Online manual" width="145" height="34"></a>
@@ -18,7 +18,7 @@ Leo Constantin, Sabine Kraml, Andre Lessa, Arpita Mondal, Wolfgang Waltenberger
   <a href="https://smodels.github.io/docs/CodeReleases"><img src="pics/navigation/releases.svg" alt="Releases" width="145" height="34"></a>
 </nav>
 
-<br><br>
+<br>
 
 [![GitHub Project](https://img.shields.io/badge/GitHub--blue?style=social&logo=GitHub)](https://github.com/SModelS)
 [![PyPI version](https://badge.fury.io/py/smodels.svg)](https://badge.fury.io/py/smodels)
@@ -111,9 +111,9 @@ Likewise, a [database.bib](https://github.com/SModelS/smodels-database-release/b
 
 <br><br>
 
-<img src="logos/logo_usp.png" height="120pt" align="bottom"> &nbsp; &nbsp;
-<img src="logos/LPSC_Grenoble_Modane.jpg" height="135pt" align="bottom"> &nbsp; &nbsp;
-<img src="logos/mbi.png" height="200pt" align="bottom">
+<img src="logos/logo_usp.png" height="100pt" align="bottom"> &nbsp; &nbsp;
+<img src="logos/LPSC_Grenoble_Modane.jpg" height="120pt" align="bottom"> &nbsp; &nbsp;
+<img src="logos/mbi-2.png" height="120pt" align="bottom">
 <!-- <img src="logos/rwth.png" height="80pt" align="middle"> &nbsp; -->
 <!-- <img src="logos/hephy-logo.png" height="140pt" align="bottom"> &nbsp; &nbsp; -->
 <!-- <img src="logos/unige.png" height="120pt" align="middle"> &nbsp; -->
